@@ -47,6 +47,19 @@ section{padding:110px 0;position:relative}
 .card h3{font-family:'Shippori Mincho',serif;font-weight:600;font-size:21px;margin:0 0 16px;letter-spacing:.08em}
 .tag{display:inline-block;font-size:12px;padding:2px 12px;border-radius:99px;background:#EDE6F5;color:#6C5A8A;margin-left:8px;vertical-align:middle;font-family:'Zen Kaku Gothic New',sans-serif;letter-spacing:.05em}
 .note{font-size:12.5px;color:#76696D}
+.gift-no{display:inline-flex;width:46px;height:46px;border-radius:50%;background:#F6D9E1;color:#8A5574;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:24px;font-style:italic;margin-bottom:14px}
+.night{background:linear-gradient(180deg,#FAF7F3 0%,#3A3347 14%,#2E2939 86%,#FAF7F3 100%);color:#F3EEF2}
+.night .ttl{color:#fff}
+.night .label{color:#D9B7CB}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 36px;padding:0;list-style:none}
+.chips li{font-size:13.5px;padding:6px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.45)}
+.night .pill{background:#fff;color:#3B3436}
+.night .pill:hover{background:#F4DCE3}
+.night .pill .arw{background:#3B3436;color:#fff}
+.night .pill.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+.night .pill.ghost:hover{background:rgba(255,255,255,.1)}
+.night .pill.ghost .arw{background:#fff;color:#3B3436}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 header{position:absolute;top:0;left:0;right:0;z-index:5;padding:24px 0}
 header .wrap{display:flex;justify-content:space-between;align-items:center;max-width:1200px}
 header nav{display:flex;gap:26px;font-size:13px;letter-spacing:.12em}
@@ -55,6 +68,7 @@ header nav a{color:#3B3436;text-decoration:none}
  .chan{grid-template-columns:1fr;max-width:230px;margin:0 auto;gap:40px}
  .two{grid-template-columns:1fr}
  header nav{display:none}
+ .night{background:linear-gradient(180deg,#FAF7F3 0%,#3A3347 6%,#2E2939 94%,#FAF7F3 100%)}
  .hero-copy{font-size:24px!important}
  .hero-en{font-size:60px!important}
  section{padding:80px 0}
@@ -69,9 +83,12 @@ header nav a{color:#3B3436;text-decoration:none}
 <a href="#" class="min" style="display:flex;align-items:center;gap:10px;font-size:17px;color:#3B3436;text-decoration:none;letter-spacing:.12em"><img src="img/logo-mark.png" alt="" width="46" height="37" style="display:block">となりの不妊治療</a>
 <nav>
 <a href="#about">わたしのこと</a>
+<a href="#gift">プレゼント</a>
+<a href="#live">夜ライブ</a>
+<a href="#community">コミュニティ</a>
 <a href="#talk">相談する</a>
-<a href="#work">企業・求職者の方へ</a>
-<a href="https://lin.ee/SFhCNFw">公式LINE</a>
+<a href="#work">企業の方へ</a>
+<a href="https://lin.ee/86NXyDP">公式LINE</a>
 </nav>
 </div>
 </header>
@@ -90,7 +107,7 @@ header nav a{color:#3B3436;text-decoration:none}
 <div style="text-align:center;max-width:680px;margin:96px auto 0">
 <p class="min hero-copy" style="font-size:30px;line-height:1.9;margin:0 0 28px;letter-spacing:.12em">待合室で、となりに座る人と<br>本音で話せたら。</p>
 <p style="margin:0 0 40px;font-size:14.5px">不妊治療の経験者・花晴(はなは)がつくる、<br>ひとりで抱えこまないための場所です。</p>
-<a class="pill" href="https://lin.ee/SFhCNFw">公式LINEでつながる<span class="arw">→</span></a>
+<a class="pill" href="https://lin.ee/86NXyDP">公式LINEでつながる<span class="arw">→</span></a>
 </div>
 </div>
 
@@ -120,7 +137,7 @@ header nav a{color:#3B3436;text-decoration:none}
 <span class="label en">Where we talk</span>
 <h2 class="ttl">見る・読む・つながる</h2>
 <div class="chan">
-<a href="https://www.youtube.com/@hanaha-ninkatsu">
+<a href="https://www.youtube.com/@tonari-ninkatsu">
 <div class="shape blob" style="background:#F6D9E1"><span class="en">YouTube</span><span class="jp">動画とライブ</span></div>
 <p style="margin:0;font-size:14px">体験談と、お金・検査の話。<br>土日21時から「夜の待合室ライブ」も。</p>
 </a>
@@ -128,13 +145,63 @@ header nav a{color:#3B3436;text-decoration:none}
 <div class="shape" style="background:#EADCF0;border-radius:47% 53% 38% 62% / 58% 44% 56% 42%"><span class="en">note</span><span class="jp">読みもの</span></div>
 <p style="margin:0;font-size:14px">採卵の麻酔、不育症検査、もらえるお金。<br>自分のペースで読みたい方に。</p>
 </a>
-<a href="https://lin.ee/SFhCNFw">
+<a href="https://lin.ee/86NXyDP">
 <div class="shape" style="background:#F9E7D9;border-radius:62% 38% 52% 48% / 42% 57% 43% 58%"><span class="en">LINE</span><span class="jp">公式アカウント</span></div>
-<p style="margin:0;font-size:14px">「もらえるお金チェックシート」をプレゼント。<br>相談・コミュニティの入り口です。</p>
+<p style="margin:0;font-size:14px">2つのプレゼントをお届け中。<br>ライブ・コミュニティ・相談の入り口です。</p>
 </a>
 </div>
 </div>
 </section>
+
+<!-- gift -->
+<section id="gift">
+<div class="wrap">
+<span class="label en">Present</span>
+<h2 class="ttl">公式LINEで、2つのプレゼント</h2>
+<p class="center" style="max-width:600px;margin:0 auto 56px">治療のことも、お金のことも、<br>「知らなかった」で損をしてほしくないから。<br>友だち追加してくれた方にお届けしています。</p>
+<div class="two">
+<div class="card">
+<span class="gift-no">1</span>
+<h3>不妊治療の<br>もらえるお金チェックシート</h3>
+<p>自治体の助成・保険の給付金・医療費控除まで。✓をつけていくだけで、自分がもらえそうなお金が分かります。</p>
+</div>
+<div class="card">
+<span class="gift-no">2</span>
+<h3>治療ステップ別チェックリスト・<br>病院選び・助成金ガイド</h3>
+<p>次のステップに進む前に、確認しておきたいことをまとめました。転院や病院選びで迷ったときにも。</p>
+</div>
+</div>
+<p class="center" style="margin:52px 0 0"><a class="pill" href="https://lin.ee/86NXyDP">公式LINEで受け取る<span class="arw">→</span></a></p>
+</div>
+</section>
+
+<!-- live -->
+<section id="live" class="night">
+<div class="narrow center">
+<span class="label en">Night waiting room</span>
+<h2 class="ttl">夜の待合室ライブ</h2>
+<ul class="chips"><li>月2〜3回</li><li>土日の21時から</li><li>顔出しなし</li><li>聞くだけOK</li></ul>
+<p class="min" style="font-size:19px;line-height:2.2;margin:0 0 28px">誰にも言えない本音を、<br>夜の待合室で吐き出しに来てください。</p>
+<p style="margin:0 0 44px">不妊治療の不安や苦しさ、ひとりで抱えていませんか。<br>治療中の人も、お休み中の人も。<br>話したい人も、聞くだけの人も大歓迎です。<br><span style="font-size:13.5px;opacity:.85">日程はYouTubeと公式LINEでお知らせします。</span></p>
+<div class="btns">
+<a class="pill" href="https://lin.ee/86NXyDP">日程をLINEで受け取る<span class="arw">→</span></a>
+<a class="pill ghost" href="https://www.youtube.com/@tonari-ninkatsu">YouTubeを見る<span class="arw">→</span></a>
+</div>
+</div>
+</section>
+
+<!-- community -->
+<section id="community">
+<div class="narrow center">
+<span class="label en">Community</span>
+<h2 class="ttl">無料コミュニティ<br>「となりの不妊治療」</h2>
+<p class="min" style="font-size:19px;line-height:2.2;margin:0 0 28px">クリニックの待合室で待っている<br>仲間と繋がれる感覚。</p>
+<p style="margin:0 0 40px">同じ目標だからこそ、本音で話せる。<br>そんな場所を用意しました🍀<br>参加は無料です。公式LINEから「参加希望」と送ってください。</p>
+<a class="pill" href="https://lin.ee/86NXyDP">公式LINEから参加する<span class="arw">→</span></a>
+</div>
+</section>
+
+<hr class="dash">
 
 <!-- talk -->
 <section id="talk" style="background:linear-gradient(180deg,#FAF7F3 0%,#F4EAF1 50%,#FAF7F3 100%)">
@@ -146,10 +213,10 @@ header nav a{color:#3B3436;text-decoration:none}
 <div class="price" style="text-align:left">
 <div><span>LINEでのチャット相談</span><b>無料</b></div>
 <div><span>オンライン相談(初回30分)</span><b>無料</b></div>
-<div><span>オンライン相談(2回目以降)</span><b>[料金]</b></div>
+<div><span>オンライン相談(2回目以降)</span><b>3,000円 / 45分</b></div>
 </div>
-<p class="note" style="margin:18px 0 40px">初回は月5名さままで。2回目以降は[時間]・Zoomです。<br>医療や治療方針についてのアドバイスはしていません。治療のことは主治医にご相談ください。</p>
-<a class="pill" href="https://lin.ee/SFhCNFw">LINEの「こべつそうだん」から申し込む<span class="arw">→</span></a>
+<p class="note" style="margin:18px 0 40px">初回は月5名さままで。2回目以降は1回45分・Zoomです。<br>医療や治療方針についてのアドバイスはしていません。治療のことは主治医にご相談ください。</p>
+<a class="pill" href="https://lin.ee/86NXyDP">LINEの「こべつそうだん」から申し込む<span class="arw">→</span></a>
 </div>
 </section>
 
@@ -165,14 +232,14 @@ header nav a{color:#3B3436;text-decoration:none}
 <h3>企業さまへ ― 研修・講習</h3>
 <p>経営者・人事・管理職の方に向けて、通院の頻度やタイミング、社員から打ち明けられたときの受け止め方、使える助成金など、当事者だからこそお話しできることをお伝えします。</p>
 <p>研修を受けていただいた企業さまは、「不妊治療に理解のある企業」としてこのサイトでご紹介します。</p>
-<p style="margin:28px 0 0"><a class="pill light" href="mailto:[メールアドレス]">研修について問い合わせる<span class="arw">→</span></a></p>
+<p style="margin:28px 0 0"><a class="pill light" href="https://lin.ee/86NXyDP">研修について公式LINEで問い合わせる<span class="arw">→</span></a></p>
 </div>
 <div class="card">
 <span class="en" style="font-size:18px;color:#B07A95">for Job seekers</span>
 <h3>治療しながら働きたい方へ<span class="tag">準備中</span></h3>
 <p>研修を受けていただいた企業さまの中から、あなたに合いそうな職場をご紹介する準備をしています。</p>
 <p>「通院で休めますか?」「急な予定変更は大丈夫?」。面接では聞きにくいことも、私から確認できるようにしたいと考えています。</p>
-<p style="margin:28px 0 0"><a class="pill light" href="https://lin.ee/SFhCNFw">開始のお知らせを受け取る<span class="arw">→</span></a></p>
+<p style="margin:28px 0 0"><a class="pill light" href="https://lin.ee/86NXyDP">開始のお知らせを受け取る<span class="arw">→</span></a></p>
 </div>
 </div>
 </div>
@@ -186,8 +253,9 @@ header nav a{color:#3B3436;text-decoration:none}
 <span class="label min" style="font-size:16px;letter-spacing:.14em">LINEスタンプ</span>
 <h2 class="ttl">言いにくいことは、<br>うさぎにまかせて。</h2>
 <img src="img/logo.png" alt="となりの不妊治療のうさぎ" width="271" height="268" style="display:block;width:240px;height:auto;margin:0 auto 36px">
-<p style="margin:0 0 36px">「今日は通院」「そっとしておいて」。<br>不妊治療中の気持ちを、文字のかわりに送れるスタンプです。</p>
-<a class="pill" href="[LINEスタンプのURL]">LINE STOREで見る<span class="arw">→</span></a>
+<p class="min" style="font-size:17px;margin:0 0 12px">おもちうさぎと仲間たち〜不妊治療中〜</p>
+<p style="margin:0 0 36px">不妊治療中、パートナーや家族に言いづらいことも、<br>うさぎがあなたの代わりにやさしく伝えてくれます。</p>
+<a class="pill" href="https://store.line.me/search/ja?q=%E3%81%8A%E3%82%82%E3%81%A1%E3%81%86%E3%81%95%E3%81%8E">LINE STOREで「おもちうさぎ」を探す<span class="arw">→</span></a>
 </div>
 </section>
 
@@ -198,10 +266,10 @@ header nav a{color:#3B3436;text-decoration:none}
 <p class="en" style="font-size:40px;margin:0 0 6px">Tonari</p>
 <p class="min" style="margin:0 0 28px;letter-spacing:.14em">となりの不妊治療</p>
 <p style="display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin:0;font-size:13px;letter-spacing:.12em">
-<a href="https://www.youtube.com/@hanaha-ninkatsu" style="color:#fff">YouTube</a>
+<a href="https://www.youtube.com/@tonari-ninkatsu" style="color:#fff">YouTube</a>
 <a href="https://note.com/tonari_ninkatsu" style="color:#fff">note</a>
 <a href="https://www.instagram.com/tonari_ninkatsu/" style="color:#fff">Instagram</a>
-<a href="https://lin.ee/SFhCNFw" style="color:#fff">公式LINE</a>
+<a href="https://lin.ee/86NXyDP" style="color:#fff">公式LINE</a>
 </p>
 </div>
 </footer>
