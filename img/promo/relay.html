@@ -1,7 +1,0 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>relay</title>
-<script>
-(async()=>{const f=new URLSearchParams(location.search).get('f')||'stamp-insta.jpg';
-const b=await (await fetch(f,{cache:'no-store'})).arrayBuffer();
-const t=window.opener||(window.parent!==window?window.parent:null); if(t){t.postMessage({relay:f,buf:b},'https://www.instagram.com',[b]);}
-document.body.textContent='ok';setTimeout(()=>window.close(),500);})();
-</script><body>…</body>
